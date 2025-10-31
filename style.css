@@ -1,0 +1,68 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: rgb(68, 64, 64);
+}
+
+h2 {
+  font-weight: lighter;
+}
+
+th {
+    height: 25px;
+    padding: 10px 15px;
+    
+}
+
+td {
+    padding: 2px 15px;
+}
+
+
+.textCenter {
+  text-align: center;
+}
+
+.textwhiteLeft {
+  color: white;
+  text-align: left;
+  padding: 2px 15px;
+}
+
+.textwhiteRight {
+  color: white;
+  text-align: right;
+  padding: 2px 15px;
+}
+
+.textwhite {
+  color: white;
+  
+}
+
+tfoot {
+    color: white;
+    font-size: large;
+    text-align: center;
+}
+
+#textgreen {
+  color: rgb(22, 155, 18);
+  font-weight: 500;
+}
+
+.bgDarkblue {
+  background-color: #1e73d1;
+}
+
+.bgBlue {
+  background-color: #c4e5ff;
+}
+
+.bgGrey {
+  background-color: #ecece9;
+}
+
+.bgGreen {
+  background-color: rgb(22, 155, 18);
+}
+
